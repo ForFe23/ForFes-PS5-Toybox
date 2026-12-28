@@ -20,7 +20,7 @@
 | Garlic SaveMgr | Manage and back up your own saved games. | [earthonion](https://github.com/earthonion/garlic-savemgr) |
 | Breeze | Manage and test compatible cheats/patches in offline play. | [Breeze](https://github.com/MiladRTX/Breeze) |
 | MAP V2 | GTA VI story-mode trainer and companion features. The reference filename is map_1442_v2.elf. | [map by tzc / re4re43](https://github.com/re4re43/map) (archived; exact release unverified) |
-| Kacpers ViceTuner v2.7.3 | GTA VI performance, visual adjustments and frame generation options. | Original source/release link pending verification |
+| Kacpers ViceTuner v2.7.3 | GTA VI performance, visual adjustments and frame generation options. | Idk where i downloaded it :p srry but its GOOOOOD |
 | **ForFes-firstperson v2.1 Resident** | Standalone first person; detects each new game session automatically. | [Instructions and credits below](#forfes-firstperson-v21-resident) |
 
 ## Quick setup
