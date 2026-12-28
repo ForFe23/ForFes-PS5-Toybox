@@ -36,8 +36,7 @@
 
 The reference console was configured for 60 Hz output with VRR off. For a 60 Hz display, if the installed ViceTuner/FGNG build supports it, start with MOTION 30 → 60 and only one frame generator enabled at once. Keep HUD protection on and the queue at the default (2) as a starting point. Follow the generator's prerequisites (including 4K output where required). Generated frames are not native frames; performance and latency depend on the scene. This is a suggested starting point, not a configuration export or a verified stutter-free benchmark.
 
-https://github.com/ForFe23/ForFes-PS5-Toybox
-
+https://www.youtube.com/watch?v=GufSW2hDxZw
 ## ForFes-firstperson v2.1 Resident
 
 **Last payload, single purpose:** first person only. Adapted from Leonida Enhanced Edition; no weather, FOV, FPS or visual changes. The maintainer confirmed v2.1 on PS5 Slim FW 14.40 / PPSA01547 / 01.003.001, including the session-reopening improvement; 41 local mock checks passed.
