@@ -4,7 +4,7 @@
 
 **PS5 Slim CFI-2115 · FW 14.40 JB · GTA VI PPSA01547 / 01.003.001 · 60 Hz**
 
-27 ELF files captured, 25 unique hashes, 12 main payloads. All 27 matched their recorded SHA-256. This is a curated reference, not a binary mirror or a guarantee that every payload works together.
+27 ELF files captured, 25 unique hashes, 12 main payloads. All 27 matched their recorded SHA-256. The curated v1.0.0 release contains 25 unique ELF binaries, replacing the captured ForFes v2.0 with the tested v2.1. It is not a guarantee that every payload works together.
 
 ## Payloads
 
@@ -23,12 +23,12 @@
 | Kacpers ViceTuner v2.7.3 | GTA VI performance, visual adjustments and frame generation options. | Idk where i downloaded it :p srry but its GOOOOOD — credits KacperFR; no verified original download currently. |
 | **ForFes-firstperson v2.1 Resident** | Standalone first person; detects each new game session automatically. | [Instructions and credits below](#forfes-firstperson-v21-resident) |
 
-**Downloads:** click the official Releases links in the table and choose the compatible build in Assets. The exact saved hashes are reference-only; the repository does not host third-party ELF files.
+**[Download the exact ELF collection — v1.0.0 Releases](https://github.com/ForFe23/ForFes-PS5-Toybox/releases/tag/v1.0.0)** — each ELF is an individual asset. The release includes [SHA256SUMS.txt](https://github.com/ForFe23/ForFes-PS5-Toybox/releases/download/v1.0.0/SHA256SUMS.txt) for the published files. The upstream links in the table remain the source for documentation, updates and credits.
 
 ## Quick setup
 
 1. Match console firmware and game version. Back up your own saves. Use the existing authorized jailbreak/homebrew setup.
-2. Download compatible versions from the upstream projects above. Compare SHA-256 against [the reference inventory](payloads.json) when you need the exact recorded file. A mismatch means the bytes differ; it does not establish whether the newer build is compatible.
+2. Download the reference binaries from the [published release](https://github.com/ForFe23/ForFes-PS5-Toybox/releases/tag/v1.0.0) or compatible updates from upstream. Compare SHA-256 against the release checksum file for the published files or [the reference inventory](payloads.json) for the original snapshot. A mismatch means the bytes differ; it does not establish whether the newer build is compatible.
 3. Use the existing loader or PS5-Tools Payload Manager. Avoid running two versions of the same payload or two mods that patch the same game feature. Respect each upstream project's required startup order and dependencies. The backup did not capture the precise autoload order or configurations.
 4. Test payloads individually before enabling autoload. Keep all gameplay mods in offline story mode.
 
@@ -40,7 +40,7 @@ The reference console was configured for 60 Hz output with VRR off. For a 60 Hz 
 
 **Last payload, single purpose:** first person only. Adapted from Leonida Enhanced Edition; no weather, FOV, FPS or visual changes. The maintainer confirmed v2.1 on PS5 Slim FW 14.40 / PPSA01547 / 01.003.001, including the session-reopening improvement; 41 local mock checks passed.
 
-**How to use (once the authorized release is available):**
+**How to use:**
 1. Start the compatible homebrew environment. Load ForFes-firstperson v2.1 once using your existing ELF loader, before opening GTA VI or while it is open.
 2. Enter story mode. Wait for ForFes-firstperson's native notification that the patch was applied.
 3. Press **R3 + D-pad Right** on foot to switch camera.
@@ -49,7 +49,9 @@ The reference console was configured for 60 Hz output with VRR off. For a 60 Hz 
 
 Target filename: **ForFes-firstperson_14.40_PPSA01547_01.003.001_v2.1.elf**.
 
-**Release status:** latest physical test reported by the maintainer; public ELF and derived source are pending permission from the relevant upstream contributors. The captured inventory contains v2.0, not v2.1. There is no v2.1 binary hash in that snapshot.
+**[Download ForFes-firstperson v2.1 Resident (.elf)](https://github.com/ForFe23/ForFes-PS5-Toybox/releases/download/v1.0.0/ForFes-firstperson_14.40_PPSA01547_01.003.001_v2.1.elf)**
+
+SHA-256: `acd8c2bffd4b084548f82923eccf62aeb2a0f7cfd1afee5b96193bb4912574a8`. The original private snapshot contained v2.0; the public release contains the separately supplied, tested v2.1 ELF.
 
 Special thanks to [Leonida Enhanced Edition / lowbit](https://github.com/lowbit/leonida-enhanced-edition), [VI-Patch / ZiZc3](https://github.com/ZiZc3/VI-Patch) and all original contributors. ForFes maintains the single-feature adaptation; the original camera patch is their work. Also thanks to the [PS5 Payload SDK](https://github.com/ps5-payload-dev/sdk) contributors.
 
@@ -57,4 +59,4 @@ Special thanks to [Leonida Enhanced Edition / lowbit](https://github.com/lowbit/
 
 [Full ELF inventory](payloads.json) · [SHA-256 reference](SHA256SUMS-reference.txt) · [Credits & distribution](docs/CREDITS.md)
 
-Unofficial. No affiliation with Sony, Rockstar Games or upstream maintainers. No game files, private configs or third-party binaries are hosted here. Respect upstream licenses; offline story mode only.
+Unofficial. No affiliation with Sony, Rockstar Games or upstream maintainers. No game files or private configs are hosted here. The release contains the curated ELF files; redistribution authorization was confirmed by the maintainer. Respect upstream licenses; offline story mode only.
