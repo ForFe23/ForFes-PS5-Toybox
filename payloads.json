@@ -1,0 +1,252 @@
+{
+  "snapshot": "2026-12-28",
+  "firmware": "14.40",
+  "console": "PS5 Slim",
+  "game": "PPSA01547 01.003.001",
+  "entries": [
+    {
+      "filename": "ps5-tools.elf",
+      "bytes": 11416264,
+      "sha256": "959bbe18cd9a8b832af5856f06ba04908011348cb5df028dd3d528d75e950aa8",
+      "kind": "main payload",
+      "project": "ps5-tools",
+      "upstream": "https://github.com/maxjivi05/PS5-Tools",
+      "distribution": "link only; exact build and redistribution permission not verified"
+    },
+    {
+      "filename": "kstuff.elf",
+      "bytes": 2031528,
+      "sha256": "0c6c39e512a52aba6f5075dbb699a60aa76f9848e13e4f323e7f4115c577a7c2",
+      "kind": "main payload",
+      "project": "kstuff",
+      "upstream": "https://github.com/EchoStretch/kstuff",
+      "distribution": "link only; exact build and redistribution permission not verified"
+    },
+    {
+      "filename": "nexHEN-PS5.elf",
+      "bytes": 2338304,
+      "sha256": "90696a2dbda2ba57f0bdc970d88da053cec2b0da5e3f30972ebf9c6ad87caf04",
+      "kind": "main payload",
+      "project": "nexhen",
+      "upstream": "https://github.com/ItsJokerZz/nexHEN",
+      "distribution": "link only; exact build and redistribution permission not verified"
+    },
+    {
+      "filename": "shadowmountplus.elf",
+      "bytes": 3643120,
+      "sha256": "ae28a25402ffa3d11edf0de835aab052d2514ac7b1a4b0a50c38ddb853b5986e",
+      "kind": "main payload",
+      "project": "shadowmountplus",
+      "upstream": "https://github.com/drakmor/ShadowMountPlus",
+      "distribution": "link only; exact build and redistribution permission not verified"
+    },
+    {
+      "filename": "ps5debug-NG.elf",
+      "bytes": 4059584,
+      "sha256": "e500902a53b7db899bf348b5bd433c3089516a4b34554b07a15fd6d790bb400e",
+      "kind": "main payload",
+      "project": "ps5debug-ng",
+      "upstream": "https://github.com/Pharaoh2k/ps5debug-NG",
+      "distribution": "link only; exact build and redistribution permission not verified"
+    },
+    {
+      "filename": "nanodns.elf",
+      "bytes": 132360,
+      "sha256": "9accb9763d126fd012eb75d870791d6ed104036424d63cefd7bbc37713b1f464",
+      "kind": "main payload",
+      "project": "nanodns",
+      "upstream": "https://github.com/drakmor/nanoDNS",
+      "distribution": "link only; exact build and redistribution permission not verified"
+    },
+    {
+      "filename": "garlic-savemgr (1).elf",
+      "bytes": 1885080,
+      "sha256": "40fc6f798d6d0bd40901ddf65e000d697b3955082b5b9258abf38fc5b93e65f2",
+      "kind": "main payload",
+      "project": "garlic-savemgr-1",
+      "upstream": "https://github.com/earthonion/garlic-savemgr",
+      "distribution": "link only; exact build and redistribution permission not verified"
+    },
+    {
+      "filename": "KacpersViceTuner_v2.7.3.elf",
+      "bytes": 1203568,
+      "sha256": "7cd9f541f4ab912cc5de370d52f15ecd17896d2fedcaf964c99a197f61d3c28d",
+      "kind": "main payload",
+      "project": "kacpersvicetuner",
+      "upstream": null,
+      "distribution": "link only; exact build and redistribution permission not verified"
+    },
+    {
+      "filename": "breeze.elf",
+      "bytes": 459664,
+      "sha256": "8c8c79a4776d136809e133a426c132d65451c56e1f5d8ca9802f881fca4eb50c",
+      "kind": "main payload",
+      "project": "breeze",
+      "upstream": "https://github.com/MiladRTX/Breeze",
+      "distribution": "link only; exact build and redistribution permission not verified"
+    },
+    {
+      "filename": "map_1442_v2.elf",
+      "bytes": 5142000,
+      "sha256": "f2a6de946dabb2ff4e017004f2683aae0aa67cdcca8010046062aba16daa9f66",
+      "kind": "main payload",
+      "project": "map",
+      "upstream": "https://github.com/re4re43/map",
+      "distribution": "link only; exact build and redistribution permission not verified"
+    },
+    {
+      "filename": "eymenhuda-elninoautoloader.elf",
+      "bytes": 2688256,
+      "sha256": "6769b9d98fea6404e05abab11ba4c0409256c0bb49d50ebb9fdc66578edeead7",
+      "kind": "main payload",
+      "project": "eymenhuda-elninoautoloader",
+      "upstream": "https://github.com/eymenhuda/elnino-autoloader",
+      "distribution": "link only; exact build and redistribution permission not verified"
+    },
+    {
+      "filename": "daemon.elf",
+      "bytes": 1049968,
+      "sha256": "94e488688350c00981a969b694d4575c45524b1c3cae9fdbe6efd59ca4486859",
+      "kind": "cached or bundled component",
+      "project": null,
+      "upstream": null,
+      "distribution": "link only; exact build and redistribution permission not verified"
+    },
+    {
+      "filename": "shellui.elf",
+      "bytes": 1230216,
+      "sha256": "bc32d43820ffa3ee74420153487e1ba209fa85bbdf36bd4646561a67b9e5afc1",
+      "kind": "cached or bundled component",
+      "project": null,
+      "upstream": null,
+      "distribution": "link only; exact build and redistribution permission not verified"
+    },
+    {
+      "filename": "elfldr_nxg.elf",
+      "bytes": 443720,
+      "sha256": "ff71bf4af7f910598cca4c5ae2177f865131ba427ff881dc70e20c1c966b6c4b",
+      "kind": "cached or bundled component",
+      "project": null,
+      "upstream": null,
+      "distribution": "link only; exact build and redistribution permission not verified"
+    },
+    {
+      "filename": "ftpsrv_nxg.elf",
+      "bytes": 166664,
+      "sha256": "7053fd36e7be2a58497c2278ab3d2b551f7fb8fc4fb81715a9ecf5f2481be6d3",
+      "kind": "cached or bundled component",
+      "project": null,
+      "upstream": null,
+      "distribution": "link only; exact build and redistribution permission not verified"
+    },
+    {
+      "filename": "klogsrv_nxg.elf",
+      "bytes": 116744,
+      "sha256": "f1aafc31f3abb849e53c4bcb736784dfff2db01550f78b6eddfabe571d539592",
+      "kind": "cached or bundled component",
+      "project": null,
+      "upstream": null,
+      "distribution": "link only; exact build and redistribution permission not verified"
+    },
+    {
+      "filename": "websrv_nxg.elf",
+      "bytes": 1202184,
+      "sha256": "9d4f9f942ddafb7c381308ce7dc1972faff1e822c1fd9e98d34e22ff51e23abf",
+      "kind": "cached or bundled component",
+      "project": null,
+      "upstream": null,
+      "distribution": "link only; exact build and redistribution permission not verified"
+    },
+    {
+      "filename": "shsrv_nxg.elf",
+      "bytes": 1294656,
+      "sha256": "65d46c99bab969e186a332fbd093816f16ab306d85b91ede0a031733c741bcb3",
+      "kind": "cached or bundled component",
+      "project": null,
+      "upstream": null,
+      "distribution": "link only; exact build and redistribution permission not verified"
+    },
+    {
+      "filename": "rpcsrv.elf",
+      "bytes": 116744,
+      "sha256": "82344495e4a28ca78c149154f10b22b655276247125ae1d256a5c4329de16ebe",
+      "kind": "cached or bundled component",
+      "project": null,
+      "upstream": null,
+      "distribution": "link only; exact build and redistribution permission not verified"
+    },
+    {
+      "filename": "gdbsrv_nxg.elf",
+      "bytes": 166112,
+      "sha256": "0919ebe9530c0a4bfd7ad76d5fb561413c21752a0302dc45be30754b84c34987",
+      "kind": "cached or bundled component",
+      "project": null,
+      "upstream": null,
+      "distribution": "link only; exact build and redistribution permission not verified"
+    },
+    {
+      "filename": "rnps-dumper.elf",
+      "bytes": 132920,
+      "sha256": "f0f8bc815cb7105b7f96512e46eee1eef854ab0620d7033cdc73a8e2b8f1f9fa",
+      "kind": "cached or bundled component",
+      "project": null,
+      "upstream": null,
+      "distribution": "link only; exact build and redistribution permission not verified"
+    },
+    {
+      "filename": "kstuff-ng.elf",
+      "bytes": 2004272,
+      "sha256": "575a6e3f9eae56bef6f5143d34d1c14891a6540ecdfd305a5b275a98aa260ac3",
+      "kind": "cached or bundled component",
+      "project": null,
+      "upstream": null,
+      "distribution": "link only; exact build and redistribution permission not verified"
+    },
+    {
+      "filename": "v-3fac219cea2ef63a.elf",
+      "bytes": 11416000,
+      "sha256": "3fac219cea2ef63a82e17545ce02c56080911fdd645b007d8a83f9c76b1eaa85",
+      "kind": "cached or bundled component",
+      "project": null,
+      "upstream": null,
+      "distribution": "link only; exact build and redistribution permission not verified"
+    },
+    {
+      "filename": "v-959bbe18cd9a8b83.elf",
+      "bytes": 11416264,
+      "sha256": "959bbe18cd9a8b832af5856f06ba04908011348cb5df028dd3d528d75e950aa8",
+      "kind": "cached or bundled component",
+      "project": null,
+      "upstream": null,
+      "distribution": "link only; exact build and redistribution permission not verified"
+    },
+    {
+      "filename": "breeze.elf",
+      "bytes": 459664,
+      "sha256": "8c8c79a4776d136809e133a426c132d65451c56e1f5d8ca9802f881fca4eb50c",
+      "kind": "cached or bundled component",
+      "project": null,
+      "upstream": null,
+      "distribution": "link only; exact build and redistribution permission not verified"
+    },
+    {
+      "filename": "autoload.elf",
+      "bytes": 2961104,
+      "sha256": "33a76cb08647876d16524e0bae8253b90e507b45f159bb41dd7e894885851529",
+      "kind": "cached or bundled component",
+      "project": null,
+      "upstream": null,
+      "distribution": "link only; exact build and redistribution permission not verified"
+    },
+    {
+      "filename": "ForFes-firstperson_14.40_PPSA01547_01.003.001.elf",
+      "bytes": 112032,
+      "sha256": "b951f0d9b8b21621768540a69901f9a5b62c0b4bbf3cfb7038031245b8798638",
+      "kind": "main payload",
+      "project": "forfes-firstperson",
+      "upstream": null,
+      "distribution": "link only; exact build and redistribution permission not verified",
+      "revision": "v2.0 (snapshot); v2.1 hardware confirmed later, binary hash not yet supplied"
+    }
+  ]
+}

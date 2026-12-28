@@ -1,2 +1,58 @@
-# ForFes-PS5-Toybox
-Curated PS5 Slim FW 14.40 payload reference for GTA VI PPSA01547 — setup, credits, SHA-256 and ForFes-firstperson v2.1.
+# 🧰 ForFes PS5 Toybox
+
+**Stop searching. Start playing.** A compact reference for the payloads on my PS5 Slim and GTA VI setup.
+
+**PS5 Slim CFI-2115 · FW 14.40 JB · GTA VI PPSA01547 / 01.003.001 · 60 Hz**
+
+27 ELF files captured, 25 unique hashes, 12 main payloads. All 27 matched their recorded SHA-256. This is a curated reference, not a binary mirror or a guarantee that every payload works together.
+
+## Payloads
+
+| Payload | What it does | Source |
+|---|---|---|
+| ElNino Autoloader | Starts the configured payloads after jailbreak; avoids launching them one by one. | [eymenhuda](https://github.com/eymenhuda/elnino-autoloader) |
+| Kstuff | Compatibility/support layer for homebrew on supported firmware. | [EchoStretch project](https://github.com/EchoStretch/kstuff) (exact build unverified) |
+| nexHEN | Homebrew toolbox, plugins and console utilities. | [ItsJokerZz](https://github.com/ItsJokerZz/nexHEN) |
+| ShadowMountPlus | Manages mounting of your legitimate local game backups. | [drakmor](https://github.com/drakmor/ShadowMountPlus) |
+| nanoDNS | Local DNS proxy for console networking. | [drakmor](https://github.com/drakmor/nanoDNS) |
+| PS5-Tools | Web interface for payloads, files, saves and services. | [maxjivi05](https://github.com/maxjivi05/PS5-Tools) |
+| PS5Debug NG | Debugging support for compatible homebrew tools. | [Pharaoh2k](https://github.com/Pharaoh2k/ps5debug-NG) |
+| Garlic SaveMgr | Manage and back up your own saved games. | [earthonion](https://github.com/earthonion/garlic-savemgr) |
+| Breeze | Manage and test compatible cheats/patches in offline play. | [Breeze](https://github.com/MiladRTX/Breeze) |
+| MAP V2 | GTA VI story-mode trainer and companion features. The reference filename is map_1442_v2.elf. | [map by tzc / re4re43](https://github.com/re4re43/map) (archived; exact release unverified) |
+| Kacpers ViceTuner v2.7.3 | GTA VI performance, visual adjustments and frame generation options. | Original source/release link pending verification |
+| **ForFes-firstperson v2.1 Resident** | Standalone first person; detects each new game session automatically. | [Instructions and credits below](#forfes-firstperson-v21-resident) |
+
+## Quick setup
+
+1. Match console firmware and game version. Back up your own saves. Use the existing authorized jailbreak/homebrew setup.
+2. Download compatible versions from the upstream projects above. Compare SHA-256 against [the reference inventory](payloads.json) when you need the exact recorded file. A mismatch means the bytes differ; it does not establish whether the newer build is compatible.
+3. Use the existing loader or PS5-Tools Payload Manager. Avoid running two versions of the same payload or two mods that patch the same game feature. Respect each upstream project's required startup order and dependencies. The backup did not capture the precise autoload order or configurations.
+4. Test payloads individually before enabling autoload. Keep all gameplay mods in offline story mode.
+
+### 60 Hz / frame generation
+
+The reference console was configured for 60 Hz output with VRR off. For a 60 Hz display, if the installed ViceTuner/FGNG build supports it, start with MOTION 30 → 60 and only one frame generator enabled at once. Keep HUD protection on and the queue at the default (2) as a starting point. Follow the generator's prerequisites (including 4K output where required). Generated frames are not native frames; performance and latency depend on the scene. This is a suggested starting point, not a configuration export or a verified stutter-free benchmark.
+
+## ForFes-firstperson v2.1 Resident
+
+**Last payload, single purpose:** first person only. Adapted from Leonida Enhanced Edition; no weather, FOV, FPS or visual changes. The maintainer confirmed v2.1 on PS5 Slim FW 14.40 / PPSA01547 / 01.003.001, including the session-reopening improvement; 41 local mock checks passed.
+
+**How to use (once the authorized release is available):**
+1. Start the compatible homebrew environment. Load ForFes-firstperson v2.1 once using your existing ELF loader, before opening GTA VI or while it is open.
+2. Enter story mode. Wait for ForFes-firstperson's native notification that the patch was applied.
+3. Press **R3 + D-pad Right** on foot to switch camera.
+4. Close and reopen GTA VI normally. The resident monitor detects a new process, waits for the game/player and applies once again. No need to resend until you reboot the console or stop the monitor.
+5. Never load v2.0 and v2.1 together. If you need to stop it, create an empty stop.txt under /data/firstperson-01547/; remove it before relaunching. This stops monitoring, not a patch already applied to the current game. Closing the game removes the in-memory patch.
+
+Target filename: **ForFes-firstperson_14.40_PPSA01547_01.003.001_v2.1.elf**.
+
+**Release status:** latest physical test reported by the maintainer; public ELF and derived source are pending permission from the relevant upstream contributors. The captured inventory contains v2.0, not v2.1. There is no v2.1 binary hash in that snapshot.
+
+Special thanks to [Leonida Enhanced Edition / lowbit](https://github.com/lowbit/leonida-enhanced-edition), [VI-Patch / ZiZc3](https://github.com/ZiZc3/VI-Patch) and all original contributors. ForFes maintains the single-feature adaptation; the original camera patch is their work. Also thanks to the [PS5 Payload SDK](https://github.com/ps5-payload-dev/sdk) contributors.
+
+---
+
+[Full ELF inventory](payloads.json) · [SHA-256 reference](SHA256SUMS-reference.txt) · [Credits & distribution](docs/CREDITS.md)
+
+Unofficial. No affiliation with Sony, Rockstar Games or upstream maintainers. No game files, private configs or third-party binaries are hosted here. Respect upstream licenses; offline story mode only.
