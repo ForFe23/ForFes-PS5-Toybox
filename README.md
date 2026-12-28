@@ -8,20 +8,22 @@
 
 ## Payloads
 
-| Payload | What it does | Source |
+| Payload | What it does | Download / source |
 |---|---|---|
-| ElNino Autoloader | Starts the configured payloads after jailbreak; avoids launching them one by one. | [eymenhuda](https://github.com/eymenhuda/elnino-autoloader) |
-| Kstuff | Compatibility/support layer for homebrew on supported firmware. | [EchoStretch project](https://github.com/EchoStretch/kstuff) (exact build unverified) |
-| nexHEN | Homebrew toolbox, plugins and console utilities. | [ItsJokerZz](https://github.com/ItsJokerZz/nexHEN) |
-| ShadowMountPlus | Manages mounting of your legitimate local game backups. | [drakmor](https://github.com/drakmor/ShadowMountPlus) |
-| nanoDNS | Local DNS proxy for console networking. | [drakmor](https://github.com/drakmor/nanoDNS) |
-| PS5-Tools | Web interface for payloads, files, saves and services. | [maxjivi05](https://github.com/maxjivi05/PS5-Tools) |
-| PS5Debug NG | Debugging support for compatible homebrew tools. | [Pharaoh2k](https://github.com/Pharaoh2k/ps5debug-NG) |
-| Garlic SaveMgr | Manage and back up your own saved games. | [earthonion](https://github.com/earthonion/garlic-savemgr) |
-| Breeze | Manage and test compatible cheats/patches in offline play. | [Breeze](https://github.com/MiladRTX/Breeze) |
-| MAP V2 | GTA VI story-mode trainer and companion features. The reference filename is map_1442_v2.elf. | [map by tzc / re4re43](https://github.com/re4re43/map) (archived; exact release unverified) |
-| Kacpers ViceTuner v2.7.3 | GTA VI performance, visual adjustments and frame generation options. | Idk where i downloaded it :p srry but its GOOOOOD |
+| ElNino Autoloader | Starts the configured payloads after jailbreak; avoids launching them one by one. | [eymenhuda · Releases](https://github.com/eymenhuda/elnino-autoloader/releases) |
+| Kstuff | Compatibility/support layer for homebrew on supported firmware. | [EchoStretch project · Releases](https://github.com/EchoStretch/kstuff/releases) (exact build unverified) |
+| nexHEN | Homebrew toolbox, plugins and console utilities. | [ItsJokerZz · Releases](https://github.com/ItsJokerZz/nexHEN/releases) |
+| ShadowMountPlus | Manages mounting of your legitimate local game backups. | [drakmor · Releases](https://github.com/drakmor/ShadowMountPlus/releases) |
+| nanoDNS | Local DNS proxy for console networking. | [drakmor · Releases](https://github.com/drakmor/nanoDNS/releases) |
+| PS5-Tools | Web interface for payloads, files, saves and services. | [maxjivi05 · Releases](https://github.com/maxjivi05/PS5-Tools/releases) |
+| PS5Debug NG | Debugging support for compatible homebrew tools. | [Pharaoh2k · Releases](https://github.com/Pharaoh2k/ps5debug-NG/releases) |
+| Garlic SaveMgr | Manage and back up your own saved games. | [earthonion · Releases](https://github.com/earthonion/garlic-savemgr/releases) |
+| Breeze | Fan curve control, live CPU/GPU temperatures and cooling presets. | [Breeze · Releases](https://github.com/MiladRTX/Breeze/releases) |
+| MAP V2 | GTA VI story-mode trainer and companion features. The reference filename is map_1442_v2.elf. | [map by tzc / re4re43 · Releases](https://github.com/re4re43/map/releases) (archived; exact release unverified) |
+| Kacpers ViceTuner v2.7.3 | GTA VI performance, visual adjustments and frame generation options. | Idk where i downloaded it :p srry but its GOOOOOD — credits KacperFR; no verified original download currently. |
 | **ForFes-firstperson v2.1 Resident** | Standalone first person; detects each new game session automatically. | [Instructions and credits below](#forfes-firstperson-v21-resident) |
+
+**Downloads:** click the official Releases links in the table and choose the compatible build in Assets. The exact saved hashes are reference-only; the repository does not host third-party ELF files.
 
 ## Quick setup
 
